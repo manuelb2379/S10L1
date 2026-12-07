@@ -32,7 +32,7 @@ class App extends Component {
           <Container>
             <Row>
               {/* colonna dei libri */}
-              <Col xs={12} md={8} onClick={(e) => e.stopPropagation()}>
+              <Col xs={12} md={8}>
                 <BookList
                   libroSelezionato={this.state.libroSelezionato}
                   onSelezionaLibro={this.handleSelezionaLibro}

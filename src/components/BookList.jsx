@@ -103,7 +103,10 @@ class BookList extends Component {
                     selezionato ? "h-100 border-danger border-3" : "h-100"
                   }
                   style={{ cursor: "pointer" }}
-                  onClick={() => this.props.onSelezionaLibro(libro)} // avvisa app del libro cliccato
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    this.props.onSelezionaLibro(libro);
+                  }} // avvisa app del libro cliccato
                 >
                   <Card.Img
                     variant="top"
